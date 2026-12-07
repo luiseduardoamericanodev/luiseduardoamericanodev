@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/luiseduardoamericanodev"><img src="./follow.svg" alt="Follow" /></a>
+<a href="https://github.com/luiseduardoamericanodev"><img src="https://img.shields.io/badge/FOLLOW-1f6feb.svg?style=for-the-badge&logo=github&logoColor=white" alt="Follow" /></a>
 <img src="https://komarev.com/ghpvc/?username=luiseduardoamericanodev&style=for-the-badge&color=8957e5&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
@@ -33,7 +33,7 @@ class LuisEduardo:
 ### 🧠 Basic Skills
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="./pandas.svg" alt="Pandas" />
+<img src="https://img.shields.io/badge/PANDAS-150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 <img src="https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 
 ### 🚀 Currently Working With
